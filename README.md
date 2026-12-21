@@ -1,3 +1,5 @@
+(**Live demo:** [View it here](https://jbj-123.github.io/color-palette/))
+
 Features:
 Generate a new palette of five random colors with the "Generate Palette" button. A fresh palette also loads each time the page opens.
 See each color's hex code displayed under its swatch.
